@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Álbum de Fotos</title>
+    <link rel="stylesheet" href="estilos.css">
+
+    <style>
+        /* GALERÍA */
+        .galeria {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .galeria img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 15px;
+            transition: transform 0.3s;
+        }
+
+        .galeria img:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+<div class="contenedor1">
+
+<header>
+    <h1>Pedro Aquiles Chile Cjuno</h1>
+    <p>Mi Álbum de Fotos</p>
+</header>
+
+<!-- MENÚ -->
+<nav>
+    <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="biografia.html">Biografía</a></li>
+        <li><a href="familia.html">Familia</a></li>
+        <li><a href="estudios.html">Estudios</a></li>
+        <li><a href="curso.html">Curso</a></li>
+        <li><a href="album.html">Álbum</a></li>
+        <li><a href="descargas.html">Descargas</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        
+    </ul>
+</nav>
+
+<div class="contenido-central">
+
+<section>
+    <h2>Álbum de Fotos</h2>
+    <p>Algunos momentos importantes de mi vida:</p>
+
+    <div class="galeria">
+        <img src="img/foto1.jpg" alt="Foto 1">
+        <img src="img/foto2.jpg" alt="Foto 2">
+        <img src="img/foto3.jpg" alt="Foto 3">
+        <img src="img/foto4.jpg" alt="Foto 4">
+        <img src="img/foto5.jpg" alt="Foto 5">
+        <img src="img/foto6.jpg" alt="Foto 6">
+        <img src="img/foto7.jpg" alt="Foto 7">
+        <img src="img/foto8.jpg" alt="Foto 8">
+        <img src="img/foto9.jpg" alt="Foto 9">
+        <img src="img/foto10.jpg" alt="Foto 10">
+    </div>
+
+    
+
+</section>
+
+<!-- ASIDE -->
+<aside>
+    <h3>Información adicional</h3>
+
+    <div class="buscador">
+        <h4>Buscar contenido</h4>
+        <input type="text" placeholder="Escribe aquí...">
+        <button>Buscar</button>
+    </div>
+
+    <h4>Redes sociales</h4>
+    <a href="https://www.facebook.com" target="_blank">Facebook</a><br>
+    <a href="https://www.instagram.com" target="_blank">Instagram</a><br>
+    <a href="https://www.youtube.com" target="_blank">YouTube</a>
+
+</aside>
+
+</div>
+
+<footer>
+    <p>Universidad Tecnológica de los Andes</p>
+    <p>Escuela Profesional de Ingeniería de Sistemas</p>
+    <p>© 2026 - Programación Web</p>
+</footer>
+
+</div>
+</body>
+</html>
